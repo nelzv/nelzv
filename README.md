@@ -1,6 +1,6 @@
 <div align="center">
 
-# <Nel Soto Diaz/>
+# < Nel Soto Diaz / >
 
 Based in Medellín, Colombia, training to become a fullstack developer.
 
